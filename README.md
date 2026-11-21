@@ -2,7 +2,7 @@
   <img src="https://img.icons8.com/color/48/000000/magritte.png"/>
 </p>
 <h1 align="center">
-  gazijarin.com 
+  ahrisam.tech
 </h1>
 <p align="center">
    <a href="https://ahrisam.tech" target="_blank">ahrisam.tech</a> built with Vite and React 19, leveraging Material UI v6 and Bootstrap 5.
