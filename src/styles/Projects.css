@@ -112,6 +112,13 @@
   font-weight: bold;
 }
 
+.project-preview {
+  width: 100%;
+  margin: 12px 0 16px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
 
 .card-desc {
   font-family: "NTR", sans-serif;

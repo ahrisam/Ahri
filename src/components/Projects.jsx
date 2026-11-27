@@ -14,6 +14,13 @@ const spotlightProjects = {
     open: "https://pos.scaleupsite.online/",
     image: "/assets/pos-system.png",
   },
+  "Behind the Hook": {
+    title: "Behind the Hook",
+    desc: "An interactive music discovery experience that helps fans connect with the story behind a song through timed listening notes, lyrics, credits, and artist content.",
+    techStack: "Django · Python · JavaScript · HTML · CSS",
+    link: "https://github.com/ahrisam/hack.git",
+    image: "/assets/behind-the-hook.png",
+  },
 };
 
 const projects = {
@@ -22,6 +29,12 @@ const projects = {
     techStack: "Django · PostgreSQL · Redis · Celery · AWS · Nginx",
     link: "https://github.com/ahrisam/POS.git",
     open: "https://pos.scaleupsite.online/",
+  },
+  "Behind the Hook": {
+    desc: "An interactive music discovery experience that helps fans connect with the story behind a song through timed listening notes, lyrics, credits, and artist content.",
+    techStack: "Django · Python · JavaScript · HTML · CSS",
+    link: "https://github.com/ahrisam/hack.git",
+    image: "/assets/behind-the-hook.png",
   },
 };
 
@@ -118,6 +131,13 @@ const Projects = () => {
                 </div>
 
                 <div className="card-title">{key}</div>
+                {projects[key]["image"] && (
+                  <img
+                    className="project-preview"
+                    src={projects[key]["image"]}
+                    alt={`${key} preview`}
+                  />
+                )}
                 <div className="card-desc">{projects[key]["desc"]}</div>
                 <div className="card-tech">{projects[key]["techStack"]}</div>
               </li>

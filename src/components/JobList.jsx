@@ -64,6 +64,15 @@ const JobList = () => {
         "Architected the backend and AWS cloud infrastructure for a multi-branch retail POS system. Features database-level tenant isolation, idempotent checkout processing, end-of-day Z-Report auditing, and automated daily SMS business insights powered by Celery, Redis, and Arkesel.",
       ],
     },
+    "Dalex SWIFT and Coded Hackathon": {
+      jobTitle: "Selected Participant & Developer @",
+      duration: "November 2026",
+      desc: [
+        "Selected as one of 35 qualifiers from 1,000+ applicants.",
+        "Built and presented Behind the Hook during the hackathon.",
+        "Developed the interactive listener experience and an artist studio for managing content and previews.",
+      ],
+    },
   };
 
   const handleChange = (event, newValue) => {

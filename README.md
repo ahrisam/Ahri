@@ -11,6 +11,14 @@
   <img src="src/assets/view.png" width="100%" alt="gazi-v2-view"/>
 </p>
 
+## Behind the Hook
+
+An interactive music discovery experience that helps fans connect with the story behind a song through timed listening notes, lyrics, credits, and artist content.
+
+<p align="center">
+  <img src="public/assets/behind-the-hook.png" width="100%" alt="Behind the Hook project preview"/>
+</p>
+
 ## 🛠 set-up
 
 1. Install the dependencies
