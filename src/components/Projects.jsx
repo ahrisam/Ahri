@@ -53,7 +53,7 @@ const Projects = () => {
         </a>
       </div>
       <div className="spotlight-projects-desktop">
-        <Carousel interval={null}>
+        <Carousel interval={5000}>
           {Object.keys(spotlightProjects).map((key, i) => (
             <Carousel.Item key={i}>
               <img
